@@ -1,0 +1,207 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Recipe Finder</title>
+
+    <!-- Google Font -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+    <!-- Font Awesome -->
+    <link rel="stylesheet"
+          href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<header>
+
+    <div class="logo">
+        <i class="fa-solid fa-utensils"></i>
+        <h2>Recipe Finder</h2>
+    </div>
+
+    <div class="header-buttons">
+
+        <button id="themeBtn">
+            <i class="fa-solid fa-moon"></i>
+        </button>
+
+    </div>
+
+</header>
+
+<section class="search-section">
+
+    <h1>Find Delicious Recipes</h1>
+
+    <p>
+        Search your favourite meals from around the world.
+    </p>
+
+    <div class="search-box">
+
+        <input
+            type="text"
+            id="searchInput"
+            placeholder="Search recipe...">
+
+        <button id="searchBtn">
+
+            <i class="fa-solid fa-magnifying-glass"></i>
+
+            Search
+
+        </button>
+
+        <button id="randomBtn">
+
+            <i class="fa-solid fa-dice"></i>
+
+            Random
+
+        </button>
+
+    </div>
+
+</section>
+
+<section class="history-section">
+
+    <div class="section-title">
+
+        <h2>
+
+            <i class="fa-solid fa-clock-rotate-left"></i>
+
+            Search History
+
+        </h2>
+
+        <button id="clearHistory">
+
+            Clear
+
+        </button>
+
+    </div>
+
+    <div id="historyContainer">
+
+    </div>
+
+</section>
+
+<section class="favorites-section">
+
+    <div class="section-title">
+
+        <h2>
+
+            <i class="fa-solid fa-heart"></i>
+
+            Favorites
+
+        </h2>
+
+    </div>
+
+    <div
+        id="favoriteContainer"
+        class="recipe-grid">
+
+    </div>
+
+</section>
+
+<section class="recipes-section">
+
+    <div class="section-title">
+
+        <h2>
+
+            <i class="fa-solid fa-bowl-food"></i>
+
+            Recipes
+
+        </h2>
+
+    </div>
+
+    <div
+        id="recipeContainer"
+        class="recipe-grid">
+
+    </div>
+
+</section>
+
+<div
+    id="loader"
+    class="loader hidden">
+
+    <div class="spinner">
+
+    </div>
+
+</div>
+
+<div
+    id="noResult"
+    class="hidden">
+
+    <i class="fa-solid fa-face-frown"></i>
+
+    <h2>No Recipes Found</h2>
+
+</div>
+
+<div
+    id="recipeModal"
+    class="modal">
+
+    <div class="modal-content">
+
+        <span
+            id="closeModal"
+            class="close">
+
+            &times;
+
+        </span>
+
+        <div id="modalBody">
+
+        </div>
+
+    </div>
+
+</div>
+
+<button id="scrollTop">
+
+    <i class="fa-solid fa-arrow-up"></i>
+
+</button>
+
+
+<footer>
+
+    <p>
+
+        Made with ❤️ using HTML, CSS & JavaScript
+
+    </p>
+
+</footer>
+
+<script src="script.js"></script>
+
+</body>
+</html>
